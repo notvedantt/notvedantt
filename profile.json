@@ -7,7 +7,7 @@
     {
       "repo": "notvedantt/TraceMoney",
       "description": "Tracks spending and budgets in India with AI category suggestions.",
-      "language": "TypeScript",
+      "language": "Python",
       "icon": "wallet"
     },
     {
