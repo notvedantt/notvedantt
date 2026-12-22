@@ -2,7 +2,7 @@
 
 ## Install
 
-Extract the ZIP and copy its contents into the root of the existing notvedantt/notvedantt repository. Keep the .github folder. Review the README replacement before committing to main. Existing PNGs and studio.gif can stay in place. The new README uses different asset names.
+Extract the ZIP and copy its contents into the root of the existing notvedantt/notvedantt repository. Keep the .github folder. Review the README replacement before committing to main.
 
 For a static profile, copy just README.md and assets/. For daily updates, include all files and enable GitHub Actions. The Refresh profile workflow needs permission to push generated files to main. A protected branch may require the manual method below.
 
