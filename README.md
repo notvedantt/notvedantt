@@ -9,7 +9,7 @@
 <!-- projects -->
 <p>
   <a href="https://github.com/notvedantt/RadarEye360"><img width="49%" src="./assets/project-1.svg" alt="RadarEye360 — An interactive radar map built with Leaflet.js. HTML"></a>
-  <a href="https://github.com/notvedantt/NeuroFLow-Edutech"><img width="49%" src="./assets/project-2.svg" alt="NeuroFLow-Edutech — A gamified learning platform for AI and machine learning. TypeScript"></a>
+  <a href="https://github.com/notvedantt/NeuroFLow-Edutech"><img width="49%" src="./assets/project-2.svg" alt="NeuroFLow-Edutech — A gamified learning platform for AI and machine learning. Python"></a>
 </p>
 
 <p>
