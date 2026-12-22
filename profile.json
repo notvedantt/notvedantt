@@ -1,0 +1,32 @@
+{
+  "name": "Vedant",
+  "handle": "notvedantt",
+  "bio": "I build Python tools for research, maps and machine learning.",
+  "focus": "Working on AMLIS, a paper-trading research system.",
+  "projects": [
+    {
+      "repo": "notvedantt/RadarEye360",
+      "description": "An interactive radar map built with Leaflet.js.",
+      "language": "HTML",
+      "icon": "radar"
+    },
+    {
+      "repo": "notvedantt/NeuroFLow-Edutech",
+      "description": "A gamified learning platform for AI and machine learning.",
+      "language": "TypeScript",
+      "icon": "brain"
+    },
+    {
+      "repo": "notvedantt/AMLIS",
+      "description": "Combines quantitative models and LLM research for paper trading.",
+      "language": "Python",
+      "icon": "chart"
+    },
+    {
+      "repo": "jayyycodes/VARUNA",
+      "description": "A conversational marine intelligence tool for India's coastline.",
+      "language": "Python",
+      "icon": "wave"
+    }
+  ]
+}
