@@ -23,7 +23,7 @@
 
 ### Ved
 
-Python developer. Working on AMLIS right now.
+Ai and Data Science enthusiast. Working on TraceMoney right now.
 
 <a href="https://github.com/notvedantt">
   <img width="400" alt="Live public GitHub commits, pull requests and stars" src="https://github-stats-extended.vercel.app/api?username=notvedantt&amp;hide_title=true&amp;hide_rank=true&amp;hide=issues,contribs&amp;show_icons=true&amp;bg_color=181d26&amp;title_color=69cd78&amp;text_color=d2d5dc&amp;icon_color=69cd78&amp;border_color=252a32">
