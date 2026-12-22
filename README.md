@@ -8,7 +8,7 @@
 
 <!-- projects -->
 <p>
-  <a href="https://github.com/notvedantt/TraceMoney"><img width="49%" src="./assets/project-1.svg" alt="TraceMoney — Tracks spending and budgets in India with AI category suggestions. TypeScript"></a>
+  <a href="https://github.com/notvedantt/TraceMoney"><img width="49%" src="./assets/project-1.svg" alt="TraceMoney — Tracks spending and budgets in India with AI category suggestions. Python"></a>
   <a href="https://github.com/notvedantt/NeuroFLow-Edutech"><img width="49%" src="./assets/project-2.svg" alt="NeuroFLow-Edutech — A gamified learning platform for AI and machine learning. Python"></a>
 </p>
 
