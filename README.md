@@ -21,7 +21,7 @@
 
 <img align="right" width="116" alt="Ved's GitHub avatar" src="https://github.com/notvedantt.png?size=128">
 
-### Ved
+### Vedant
 
 Ai and Data Science enthusiast. Working on TraceMoney right now.
 
