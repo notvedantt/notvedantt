@@ -1,8 +1,8 @@
 {
   "name": "Vedant",
   "handle": "notvedantt",
-  "bio": "I build Python tools for research, maps and machine learning.",
-  "focus": "Working on AMLIS, a paper-trading research system.",
+  "bio": "Artificial Intelligence and Data Science Enthusiast",
+  "focus": "Working on TraceMoney, an AI Finance Tracker.",
   "projects": [
     {
       "repo": "notvedantt/RadarEye360",
