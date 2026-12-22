@@ -8,7 +8,7 @@ For a static profile, copy just README.md and assets/. For daily updates, includ
 
 ## Update progress
 
-Edit profile.json to change the bio, current focus or projects. Keep bio and focus short enough to fit on one line. Each project needs an owner/repo, short description, language and icon. Choose radar, brain, chart or wave. Keep descriptions to three lines of 36 characters or fewer. The workflow updates the linked project cards after a push to main. Keep the two project markers in README.md.
+Edit profile.json to change the bio, current focus or projects. Keep bio and focus short enough to fit on one line. Each project needs an owner/repo, short description, language and icon. Choose wallet, radar, brain, chart or wave. Keep descriptions to three lines of 36 characters or fewer. The workflow updates the linked project cards after a push to main. Keep the two project markers in README.md.
 
 The calendar refreshes daily at 05:17 UTC or from Actions → Refresh profile → Run workflow. It reads the public GitHub contribution calendar. The first three metrics cover the 365 days ending on the displayed date. The last metric counts contributions in the final 30 days. A streak counts consecutive days with at least one contribution. If GitHub changes its calendar markup or is unavailable, the workflow uses the saved snapshot and logs a warning.
 

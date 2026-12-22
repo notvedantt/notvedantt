@@ -5,10 +5,10 @@
   "focus": "Working on TraceMoney, an AI Finance Tracker.",
   "projects": [
     {
-      "repo": "notvedantt/RadarEye360",
-      "description": "An interactive radar map built with Leaflet.js.",
-      "language": "HTML",
-      "icon": "radar"
+      "repo": "notvedantt/TraceMoney",
+      "description": "Tracks spending and budgets in India with AI category suggestions.",
+      "language": "TypeScript",
+      "icon": "wallet"
     },
     {
       "repo": "notvedantt/NeuroFLow-Edutech",
